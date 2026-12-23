@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" font-family="Helvetica,Arial,sans-serif" font-size="15">
+<rect width="900" height="470" fill="#fff"/>
+<rect x="350" y="40" width="200" height="370" rx="10" fill="#1f2937"/>
+<text x="450" y="202" fill="#fff" text-anchor="middle" font-size="18" font-weight="bold">ESP32</text><text x="450" y="223" fill="#cbd5e1" text-anchor="middle">DevKit V1 (30 pines)</text>
+<text x="362" y="85" text-anchor="start" fill="#fff" >GPIO 26</text>
+<polyline points="350,80 255,80" fill="none" stroke="#374151" stroke-width="2"/>
+<polyline points="195,80 60,80" fill="none" stroke="#374151" stroke-width="2"/>
+<circle cx="255" cy="80" r="4" fill="#374151"/><circle cx="195" cy="80" r="4" fill="#374151"/>
+<polyline points="195,68 255,68" fill="none" stroke="#374151" stroke-width="2"/>
+<polyline points="225,68 225,56" fill="none" stroke="#374151" stroke-width="2"/>
+<text x="225" y="105" text-anchor="middle" fill="#111" >Normal</text>
+<text x="362" y="170" text-anchor="start" fill="#fff" >GPIO 25</text>
+<polyline points="350,165 255,165" fill="none" stroke="#374151" stroke-width="2"/>
+<polyline points="195,165 60,165" fill="none" stroke="#374151" stroke-width="2"/>
+<circle cx="255" cy="165" r="4" fill="#374151"/><circle cx="195" cy="165" r="4" fill="#374151"/>
+<polyline points="195,153 255,153" fill="none" stroke="#374151" stroke-width="2"/>
+<polyline points="225,153 225,141" fill="none" stroke="#374151" stroke-width="2"/>
+<text x="225" y="190" text-anchor="middle" fill="#111" >Espera</text>
+<text x="362" y="255" text-anchor="start" fill="#fff" >GPIO 33</text>
+<polyline points="350,250 255,250" fill="none" stroke="#374151" stroke-width="2"/>
+<polyline points="195,250 60,250" fill="none" stroke="#374151" stroke-width="2"/>
+<circle cx="255" cy="250" r="4" fill="#374151"/><circle cx="195" cy="250" r="4" fill="#374151"/>
+<polyline points="195,238 255,238" fill="none" stroke="#374151" stroke-width="2"/>
+<polyline points="225,238 225,226" fill="none" stroke="#374151" stroke-width="2"/>
+<text x="225" y="275" text-anchor="middle" fill="#111" >Falla</text>
+<text x="362" y="340" text-anchor="start" fill="#fff" >GPIO 32</text>
+<polyline points="350,335 255,335" fill="none" stroke="#374151" stroke-width="2"/>
+<polyline points="195,335 60,335" fill="none" stroke="#374151" stroke-width="2"/>
+<circle cx="255" cy="335" r="4" fill="#374151"/><circle cx="195" cy="335" r="4" fill="#374151"/>
+<polyline points="195,323 255,323" fill="none" stroke="#374151" stroke-width="2"/>
+<polyline points="225,323 225,311" fill="none" stroke="#374151" stroke-width="2"/>
+<text x="225" y="360" text-anchor="middle" fill="#111" >Mantenimiento</text>
+<text x="538" y="85" text-anchor="end" fill="#fff" >GPIO 27</text>
+<polyline points="550,80 600,80" fill="none" stroke="#374151" stroke-width="2"/>
+<rect x="600" y="71" width="60" height="18" fill="#fff" stroke="#374151" stroke-width="2"/>
+<text x="630" y="65" text-anchor="middle" fill="#111" >220 Ω</text>
+<polyline points="660,80 720,80" fill="none" stroke="#374151" stroke-width="2"/>
+<polygon points="720,66 720,94 746,80" fill="#22c55e" stroke="#374151" stroke-width="2"/>
+<polyline points="746,66 746,94" fill="none" stroke="#374151" stroke-width="2"/>
+<polyline points="746,80 840,80" fill="none" stroke="#374151" stroke-width="2"/>
+<text x="733" y="112" text-anchor="middle" fill="#111" >Verde</text>
+<text x="538" y="170" text-anchor="end" fill="#fff" >GPIO 14</text>
+<polyline points="550,165 600,165" fill="none" stroke="#374151" stroke-width="2"/>
+<rect x="600" y="156" width="60" height="18" fill="#fff" stroke="#374151" stroke-width="2"/>
+<text x="630" y="150" text-anchor="middle" fill="#111" >220 Ω</text>
+<polyline points="660,165 720,165" fill="none" stroke="#374151" stroke-width="2"/>
+<polygon points="720,151 720,179 746,165" fill="#facc15" stroke="#374151" stroke-width="2"/>
+<polyline points="746,151 746,179" fill="none" stroke="#374151" stroke-width="2"/>
+<polyline points="746,165 840,165" fill="none" stroke="#374151" stroke-width="2"/>
+<text x="733" y="197" text-anchor="middle" fill="#111" >Amarillo</text>
+<text x="538" y="255" text-anchor="end" fill="#fff" >GPIO 13</text>
+<polyline points="550,250 600,250" fill="none" stroke="#374151" stroke-width="2"/>
+<rect x="600" y="241" width="60" height="18" fill="#fff" stroke="#374151" stroke-width="2"/>
+<text x="630" y="235" text-anchor="middle" fill="#111" >220 Ω</text>
+<polyline points="660,250 720,250" fill="none" stroke="#374151" stroke-width="2"/>
+<polygon points="720,236 720,264 746,250" fill="#ef4444" stroke="#374151" stroke-width="2"/>
+<polyline points="746,236 746,264" fill="none" stroke="#374151" stroke-width="2"/>
+<polyline points="746,250 840,250" fill="none" stroke="#374151" stroke-width="2"/>
+<text x="733" y="282" text-anchor="middle" fill="#111" >Rojo</text>
+<text x="538" y="340" text-anchor="end" fill="#fff" >GPIO 12</text>
+<polyline points="550,335 600,335" fill="none" stroke="#374151" stroke-width="2"/>
+<rect x="600" y="326" width="60" height="18" fill="#fff" stroke="#374151" stroke-width="2"/>
+<text x="630" y="320" text-anchor="middle" fill="#111" >220 Ω</text>
+<polyline points="660,335 720,335" fill="none" stroke="#374151" stroke-width="2"/>
+<polygon points="720,321 720,349 746,335" fill="#3b82f6" stroke="#374151" stroke-width="2"/>
+<polyline points="746,321 746,349" fill="none" stroke="#374151" stroke-width="2"/>
+<polyline points="746,335 840,335" fill="none" stroke="#374151" stroke-width="2"/>
+<text x="733" y="367" text-anchor="middle" fill="#111" >Azul</text>
+<polyline points="60,80 60,440" fill="none" stroke="#374151" stroke-width="2"/>
+<circle cx="60" cy="80" r="4" fill="#374151"/>
+<circle cx="60" cy="165" r="4" fill="#374151"/>
+<circle cx="60" cy="250" r="4" fill="#374151"/>
+<circle cx="60" cy="335" r="4" fill="#374151"/>
+<polyline points="840,80 840,440" fill="none" stroke="#374151" stroke-width="2"/>
+<circle cx="840" cy="80" r="4" fill="#374151"/>
+<circle cx="840" cy="165" r="4" fill="#374151"/>
+<circle cx="840" cy="250" r="4" fill="#374151"/>
+<circle cx="840" cy="335" r="4" fill="#374151"/>
+<polyline points="60,440 840,440" fill="none" stroke="#374151" stroke-width="2"/>
+<polyline points="450,410 450,440" fill="none" stroke="#374151" stroke-width="2"/>
+<circle cx="450" cy="440" r="4" fill="#374151"/>
+<text x="450" y="402" text-anchor="middle" fill="#fff" >GND</text>
+<text x="470" y="460" text-anchor="start" fill="#111" >GND común</text>
+</svg>

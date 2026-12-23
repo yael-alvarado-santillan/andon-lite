@@ -1,0 +1,10 @@
+# Lo genera idf.py; no se sube
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+.vscode/
+.DS_Store
+# Credenciales (Fase 3 en adelante)
+secrets.h
+.env
